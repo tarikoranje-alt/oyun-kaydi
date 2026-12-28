@@ -1,0 +1,27 @@
+/* Oyun Kaydı — sol üstteki minik işaret */
+.oyun-kaydi-isaret {
+  background-color: rgba(0, 0, 0, 0.45);
+  border-radius: 4px;
+  padding: 1px 5px 1px 4px;
+  spacing: 4px;
+}
+.oyun-kaydi-yazi {
+  font-size: 8pt;
+  font-weight: 800;
+  color: #ffffff;
+}
+.oyun-kaydi-nokta {
+  width: 7px;
+  height: 7px;
+  border-radius: 4px;
+  background-color: #ff3b30;
+}
+.oyun-kaydi-durak { spacing: 2px; }
+.oyun-kaydi-cubuk {
+  width: 2px;
+  height: 8px;
+  background-color: #ffd60a;
+}
+.oyun-kaydi-isaret:duraklatildi .oyun-kaydi-yazi { color: #ffd60a; }
+.oyun-kaydi-isaret:kaydedildi .oyun-kaydi-yazi { color: #8de58a; }
+.oyun-kaydi-isaret:hata .oyun-kaydi-yazi { color: #ff8a80; }

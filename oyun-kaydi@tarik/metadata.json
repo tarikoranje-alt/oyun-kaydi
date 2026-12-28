@@ -1,0 +1,8 @@
+{
+  "uuid": "oyun-kaydi@tarik",
+  "name": "Oyun Kaydı",
+  "description": "Kısayol tuşuyla hafif ekran kaydı (ses dahil): bir tuş başlat/durdur, bir tuş duraklat/devam; kayıt sırasında sol üstte minik REC / PAUSE işareti.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.oyun-kaydi",
+  "version": 1
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.oyun-kaydi" path="/org/gnome/shell/extensions/oyun-kaydi/">
+    <key name="kayit-tusu" type="as">
+      <default><![CDATA[['<Super>r']]]></default>
+      <summary>Kaydı başlat / durdur</summary>
+    </key>
+    <key name="duraklat-tusu" type="as">
+      <default><![CDATA[['<Super>t']]]></default>
+      <summary>Kaydı duraklat / devam ettir</summary>
+    </key>
+    <key name="kaynak" type="s">
+      <choices><choice value="pencere"/><choice value="ekran"/></choices>
+      <default>'pencere'</default>
+      <summary>Neyi kaydet: odaktaki pencere ya da bütün ekran</summary>
+    </key>
+    <key name="kalite" type="s">
+      <choices><choice value="hafif"/><choice value="normal"/><choice value="akici"/></choices>
+      <default>'hafif'</default>
+      <summary>Kalite</summary>
+    </key>
+    <key name="mikrofon" type="b">
+      <default>false</default>
+      <summary>Mikrofonu da kaydet</summary>
+    </key>
+    <key name="klasor" type="s">
+      <default>''</default>
+      <summary>Kayıt klasörü (boşsa ~/Videos/Oyun Kayıtları)</summary>
+    </key>
+  </schema>
+</schemalist>
