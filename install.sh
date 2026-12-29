@@ -3,7 +3,8 @@
 set -e
 D=$(cd "$(dirname "$0")" && pwd); U=oyun-kaydi@tarik
 H=$HOME/.local/share/gnome-shell/extensions/$U
-glib-compile-schemas "$D/$U/schemas"
+mkdir -p "$(dirname "$H")"
+glib-compile-schemas "$D/$U/schemas" 2>/dev/null || [ -f "$D/$U/schemas/gschemas.compiled" ]
 rm -rf "$H.yeni"; cp -r "$D/$U" "$H.yeni"; rm -rf "$H"; mv "$H.yeni" "$H"
 mkdir -p "$(xdg-user-dir VIDEOS)/Oyun Kayıtları"
 mkdir -p "$HOME/.local/share/applications"
